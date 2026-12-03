@@ -22,6 +22,14 @@
 ###  1. Draw a horizontal line and locate C 
 ###  2. At C, draw CB of length 20 mm inclined at 1200 
 ###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
+## 4. Thus the simulation is done by visual lab software
+## Vxy=Velocity of x with respect to y
+Vx=Velocity of x with respect to ground
+Va=100 mm/s     ω3=-1.11rad/s
+Vba=-66.48 mm/s
+Vb=-93.58 mm/s
+
+
 
 ## Output
 <img width="957" height="652" alt="Screenshot 2026-12-03 102603" src="https://github.com/user-attachments/assets/a8f30692-7aa2-440c-8133-1872b2185f48" />
