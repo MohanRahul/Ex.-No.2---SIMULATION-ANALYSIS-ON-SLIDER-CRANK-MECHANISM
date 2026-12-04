@@ -8,7 +8,7 @@
 
 
 ## REQUIREMENTS:
-###   ●	visual lab software
+###   ●	virtual lab software
 ###   ●	Processor: Minimum 1.5 GHz
 ###   ●	RAM: Minimum 512 MB
 ###   ●	Operating System: Windows XP, Windows Vista, Windows 7, Windows 8 or higher.
@@ -22,7 +22,7 @@
 ###  1. Draw a horizontal line and locate C 
 ###  2. At C, draw CB of length 20 mm inclined at 1200 
 ###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
-## 4. Thus the simulation is done by visual lab software
+## 4. Thus the simulation is done by virtual lab software
 ## 5. Vxy=Velocity of x with respect to y
 Vx=Velocity of x with respect to ground
 Va=100 mm/s     ω3=-1.11rad/s
